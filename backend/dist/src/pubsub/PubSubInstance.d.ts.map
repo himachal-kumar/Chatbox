@@ -1,0 +1,1 @@
+{"version":3,"file":"PubSubInstance.d.ts","sourceRoot":"","sources":["../../../src/pubsub/PubSubInstance.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,MAAM,EAAE,MAAM,uBAAuB,CAAC;AAC/C,OAAO,EAAE,OAAO,EAAE,MAAM,mBAAmB,CAAC;AAE5C,UAAU,aAAa;IACrB,CAAC,KAAK,EAAE,MAAM,GAAG,OAAO,CAAC;IACzB,cAAc,EAAE;QAAE,aAAa,EAAE,OAAO,CAAA;KAAE,CAAC;CAC5C;AAED,eAAO,MAAM,MAAM,uBAA8B,CAAC"}

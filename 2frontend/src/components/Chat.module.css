@@ -1,0 +1,176 @@
+/* Chat container */
+.chatContainer {
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 16px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #1e1e2f;
+  border-radius: 12px;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  height: 90vh;
+}
+
+/* Title */
+.chatTitle {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #ff9800;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+/* Message list area */
+.messagesList {
+  flex: 1;
+  overflow-y: auto;
+  border: 1px solid #333;
+  background: #2a2a3d;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 16px;
+  scrollbar-width: thin;
+  scrollbar-color: #555 #2a2a3d;
+}
+
+/* Custom scrollbars */
+.messagesList::-webkit-scrollbar {
+  width: 6px;
+}
+.messagesList::-webkit-scrollbar-thumb {
+  background: #555;
+  border-radius: 4px;
+}
+.messagesList::-webkit-scrollbar-track {
+  background: #2a2a3d;
+}
+
+/* Each message wrapper */
+.messageItem {
+  display: flex;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  max-width: 75%;
+}
+
+/* Receiver (left side) */
+.otherMessage {
+  justify-content: flex-start;
+}
+
+.otherMessage .messageBubble {
+  background: #3a3a4f;
+  color: #fff;
+  border-radius: 12px 12px 12px 0;
+  padding: 10px 14px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+/* Sender (right side) */
+.myMessage {
+  justify-content: flex-end;
+  margin-left: auto;
+}
+
+.myMessage .messageBubble {
+  background: #ff9800;
+  color: #fff;
+  border-radius: 12px 12px 0 12px;
+  padding: 10px 14px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+/* Bubble content */
+.messageBubble {
+  display: inline-block;
+  max-width: 100%;
+  word-wrap: break-word;
+}
+
+.messageText {
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Timestamp inside bubble */
+.timestamp {
+  display: block;
+  font-size: 0.75rem;
+  margin-top: 4px;
+  opacity: 0.8;
+  text-align: right;
+}
+
+/* Form area */
+.messageForm {
+  display: flex;
+  gap: 12px;
+  margin-top: auto;
+}
+
+/* Input fields */
+.inputName,
+.inputMessage {
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 1px solid #555;
+  border-radius: 8px;
+  background: #1b1b28;
+  color: #fff;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.inputName:focus,
+.inputMessage:focus {
+  outline: none;
+  border-color: #ff9800;
+  box-shadow: 0 0 6px #ff980088;
+}
+
+/* Flex proportions */
+.inputName {
+  flex: 1;
+}
+.inputMessage {
+  flex: 3;
+}
+
+/* Send button */
+.sendButton {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #ff9800;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.1s ease;
+  user-select: none;
+}
+
+.sendButton:hover {
+  background-color: #e68900;
+  transform: translateY(-2px);
+}
+.sendButton:active {
+  transform: translateY(0);
+}
+
+/* Loading & error states */
+.loading,
+.error {
+  text-align: center;
+  padding: 20px;
+  font-size: 1rem;
+}
+
+.loading {
+  color: #ff9800;
+}
+
+.error {
+  color: #f44336;
+  font-weight: 600;
+}

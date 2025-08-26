@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "jsdoc": "^4.0.4",
+    "typedoc": "^0.28.11"
+  },
+  "dependencies": {
+    "typescript": "^5.9.2"
+  }
+}

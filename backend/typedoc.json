@@ -1,0 +1,11 @@
+{
+  "entryPoints": ["./src/index.ts", "./src/models", "./src/pubsub", "./src/schema", "./src/utils"],
+  "out": "./docs",
+  "tsconfig": "./tsconfig.json",
+  "excludePrivate": true,
+  "excludeProtected": true,
+  "excludeInternal": true,
+  "excludeExternals": true,
+  "excludeNotDocumented": false,
+  "theme": "default"
+}
